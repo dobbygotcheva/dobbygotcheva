@@ -36,6 +36,7 @@ LANG_DOTS = {
     "TypeScript": "#3178C6",
     "PHP": "#4F5D95",
     "Rust": "#DEA584",
+    "Angular Academy · CoddyKit": "#DD0031",
     "TypeScript Academy · CoddyKit": "#3178C6",
     "Problem Solving (Basic) · HackerRank": "#2EC866",
 }
@@ -72,6 +73,7 @@ TAGS = {
         "TypeScript",
         "PHP",
         "Rust",
+        "Angular Academy · CoddyKit",
         "TypeScript Academy · CoddyKit",
         "Problem Solving (Basic) · HackerRank",
     ],
