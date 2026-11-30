@@ -39,9 +39,7 @@
 
 **📜 Certificates**
 
-<a href="https://www.coddykit.com/certificates?token=DoQr7aq05Bmf"><img src="pills/angular-academy-coddykit.svg" alt="Angular Academy · CoddyKit"></a><br>
-<a href="https://www.coddykit.com/certificates?token=UF39wciO83wy"><img src="pills/typescript-academy-coddykit.svg" alt="TypeScript Academy · CoddyKit"></a><br>
-<a href="https://www.hackerrank.com/certificates/iframe/00c3db86eb2d"><img src="pills/problem-solving-basic-hackerrank.svg" alt="Problem Solving (Basic) · HackerRank"></a>
+<a href="https://www.coddykit.com/certificates?token=DoQr7aq05Bmf"><img src="pills/angular-academy-coddykit.svg" alt="Angular Academy · CoddyKit"></a><br><a href="https://www.coddykit.com/certificates?token=UF39wciO83wy"><img src="pills/typescript-academy-coddykit.svg" alt="TypeScript Academy · CoddyKit"></a><br><a href="https://www.hackerrank.com/certificates/iframe/00c3db86eb2d"><img src="pills/problem-solving-basic-hackerrank.svg" alt="Problem Solving (Basic) · HackerRank"></a>
 
 </td>
 <td valign="top">
